@@ -25,13 +25,7 @@ Checkout the [demo](https://nuxy.github.io/tidy-table) for examples of use.
 
 Add to an existing [React](https://reactjs.org) project using [YARN](https://yarnpkg.com).
 
-### React [v19](https://react.dev)
-
     $ yarn add react-tidy-table
-
-### React [v18](https://18.react.dev)
-
-    $ yarn add react-tidy-table@0.2
 
 ## Usage
 
