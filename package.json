@@ -31,7 +31,7 @@
     "prop-types": "^15.8.1",
     "react": "^19.3.1",
     "react-dom": "^19.3.1",
-    "tidy-table": "^4.0.13"
+    "tidy-table": "^4.1.0"
   },
   "devDependencies": {
     "@babel/cli": "^8.1.8",
